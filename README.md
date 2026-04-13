@@ -2,15 +2,14 @@
 
 ## Repository Outline
 
-1. P1M2_Fajar_Rachman.ipynb - Notebook utama berisi EDA, feature engineering, modeling, evaluation, dan hyperparameter tuning.
-2. P1M2_Fajar_Rachman_inf.ipynb - Notebook untuk model inference menggunakan data baru.
-3. P1M2_Fajar_Rachman_conceptual.txt - Jawaban conceptual problems (Bagging, Random Forest vs Boosting, Cross Validation).
-4. deployment/ - Folder berisi source code untuk model deployment menggunakan Streamlit.
+1. notebook.ipynb - Notebook utama berisi EDA, feature engineering, modeling, evaluation, dan hyperparameter tuning.
+2. notebook_inf.ipynb - Notebook untuk model inference menggunakan data baru.
+3. deployment/ - Folder berisi source code untuk model deployment menggunakan Streamlit.
    - app.py - File utama Streamlit app.
    - prediction.py - Logic untuk load model dan melakukan prediksi.
    - eda.py - Visualisasi ringkas untuk halaman EDA di web app.
    - requirements.txt - Library yang digunakan untuk deployment.
-5. url.txt - Berisi URL dataset, model (Google Drive), dan deployment (HuggingFace Space).
+4. url.txt - Berisi URL dataset, model (Google Drive), dan deployment (HuggingFace Space).
 
 ---
 
