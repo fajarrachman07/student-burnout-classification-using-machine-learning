@@ -101,3 +101,6 @@ https://scikit-learn.org/
 
 Streamlit Documentation:
 https://docs.streamlit.io/
+
+Best Model:
+https://drive.google.com/drive/folders/1q-Lpjy8wj-tvkQGZLSerECb6n2X-tsJ9?usp=sharing
