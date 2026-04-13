@@ -1,0 +1,8 @@
+Dataset URL:
+https://www.kaggle.com/datasets/sehaj1104/student-mental-health-and-burnout-dataset
+
+Model URL:
+https://drive.google.com/drive/folders/1q-Lpjy8wj-tvkQGZLSerECb6n2X-tsJ9?usp=sharing
+
+Deployment URL:
+https://huggingface.co/spaces/fajarrachman07/student-burnout-prediction
